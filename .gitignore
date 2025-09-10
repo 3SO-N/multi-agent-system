@@ -1,0 +1,19 @@
+# Environment
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Generated reports (personal queries)
+outputs/
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
